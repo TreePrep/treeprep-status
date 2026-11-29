@@ -1,7 +1,7 @@
 url: https://$TREEPREP_API_HOST/api/health
 status: up
 code: 200
-responseTime: 269
-lastUpdated: 2026-11-28T04:25:36.605Z
+responseTime: 687
+lastUpdated: 2026-11-29T03:24:27.656Z
 startTime: 2026-11-02T16:11:51.914Z
 generator: Upptime <https://github.com/upptime/upptime>
